@@ -1,0 +1,18 @@
+
+def menu_calc():
+    print("\n" + "=" * 40)
+    print("       PROFESSIONAL CALCULATOR")
+    print("=" * 40)
+    print("1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+    print("5. Power (x^y)")
+    print("6. Square Root")
+    print("7. Percentage")
+    print("8. Factorial")
+    print("9. Logarithm (Base 10)")
+    print("0. Exit")
+    print("=" * 40)
+    print("/calc -- calculate normal")
+    print("/plt -- plot a graph")
